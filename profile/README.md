@@ -16,14 +16,14 @@ Historical, superseded, learning, infrastructure, and hardware repositories pres
 
 | Group | Count | Purpose |
 |---|---:|---|
-| 🎓 Learning & Coursework | 10 | Coursework, experiments, and learning repositories |
+| 🎓 Learning & Coursework | 11 | Coursework, experiments, and learning repositories |
 | 🖨️ Hardware / 3D Printing | 5 | 3D printing, ESP32, and hardware notes |
 | 🖥️ Infrastructure & Environment | 5 | Previous shell, environment, and infrastructure generations |
 | 🥬 AndhraFresh | 10 | Superseded AndhraFresh generations |
 | 🎬 DramasPicks | 4 | Superseded DramasPicks generations |
 | 🧩 RIKAHA | 2 | Historical and superseded RIKAHA work |
 | 📦 Miscellaneous Historical | 4 | Other preserved historical projects |
-| **Total archived** | **40** | |
+| **Total archived** | **41** | |
 
 ---
 
@@ -42,6 +42,7 @@ Coursework, experiments, and learning repositories.
 - [`Computational-Geometry`](https://github.com/k6ros-archive/Computational-Geometry) — `learning`
 - [`CPP`](https://github.com/k6ros-archive/CPP) — `learning`
 - [`GameStore`](https://github.com/k6ros-archive/GameStore) — `learning`
+- [`Git-setup-in-linux`](https://github.com/k6ros-archive/Git-setup-in-linux) — `learning`
 - [`github-learning-lab`](https://github.com/k6ros-archive/github-learning-lab) — `learning`
 - [`ML`](https://github.com/k6ros-archive/ML) — `learning`
 - [`MyAndroidApp`](https://github.com/k6ros-archive/MyAndroidApp) — `learning`
