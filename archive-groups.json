@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "groups": {
+    "dramaspicks": {"title": "DramasPicks", "emoji": "🎬", "purpose": "Superseded DramasPicks generations"},
+    "andhrafresh": {"title": "AndhraFresh", "emoji": "🥬", "purpose": "Superseded AndhraFresh generations"},
+    "rikaha": {"title": "RIKAHA", "emoji": "🧩", "purpose": "Historical and superseded RIKAHA work"},
+    "infra": {"title": "Infrastructure & Environment", "emoji": "🖥️", "purpose": "Previous shell, environment, and infrastructure generations"},
+    "learning": {"title": "Learning & Coursework", "emoji": "🎓", "purpose": "Coursework, experiments, and learning repositories"},
+    "hardware": {"title": "Hardware / 3D Printing", "emoji": "🖨️", "purpose": "3D printing, ESP32, and hardware notes"},
+    "websites": {"title": "Websites & Domains", "emoji": "🌐", "purpose": "Historical websites and domain-backed repositories"},
+    "misc": {"title": "Miscellaneous Historical", "emoji": "📦", "purpose": "Other preserved historical projects"}
+  }
+}
